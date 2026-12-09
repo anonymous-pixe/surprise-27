@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>SECRET FILE: ???</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div id="progress"></div>
+
+<section id="terminal">
+  <div class="term-box"><pre id="termText" aria-live="polite"></pre>
+  <div id="access" hidden><p class="granted">ACCESS GRANTED</p>
+  <button class="btn" id="enterBtn">[ ENTER THE SURPRISE ]</button></div></div>
+</section>
+
+<main id="main" hidden>
+  <button id="musicBtn" class="music" aria-pressed="false">♪ MUSIC OFF</button>
+  <audio id="audio" src="assets/music/birthday.mp3" loop preload="none"></audio>
+
+  <section id="hero">
+    <p class="label">SECRET FILE: DAPDAP</p>
+    <h1>HAPPY BIRTHDAY,<br>DAPDAP!</h1>
+    <div class="big16" aria-label="16">16</div>
+    <p class="level">LEVEL 16 UNLOCKED</p>
+    <p>Another year, another adventure.<br>Let's make it unforgettable.</p>
+    <p class="date">27 DECEMBER 2026</p>
+    <div id="countdown" class="countdown"></div>
+    <div class="row"><a class="btn" href="#letter">Baca Pesan</a><a class="btn" href="#memories">Lihat Galeri</a></div>
+  </section>
+
+  <section id="memories" class="reveal">
+    <h2>A LITTLE COLLECTION OF MEMORIES</h2>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section id="quiz" class="reveal">
+    <h2>ARE YOU READY?</h2>
+    <div class="card" id="quizBox"></div>
+  </section>
+
+  <section id="letter" class="reveal">
+    <h2>JUST A REMINDER.</h2>
+    <div class="card letter"><p id="letterText"></p><p class="sign">— Someone, somewhere.</p>
+    <div class="joke"><p>"I say love you, you jawab apa? IDCC..."</p><p>"Balasan singkatmu tidak membuatku mundur. Anyway, happy birthday! 😂"</p></div></div>
+  </section>
+
+  <section id="final" class="reveal">
+    <h2>ONE LAST SURPRISE.</h2>
+    <button class="btn" id="giftBtn">[ OPEN YOUR GIFT ]</button>
+    <div id="gift" class="card" hidden>
+      <p>Semoga langkah demi langkah yang kamu lewati menjadi bagian yang paling menyenangkan untukmu.</p>
+      <p>Aku selalu berharap hal-hal baik datang kepadamu.</p>
+      <p>Walaupun kita sudah nggak bertemu, tetap sehat-sehat dan bahagia selalu.</p>
+      <p>Stay awesome, Dapdap! 🤍</p>
+      <p class="sign">FROM: YOUR SECRET FRIEND</p>
+    </div>
+  </section>
+  <div id="spotifyBox" class="spotify" hidden></div>
+</main>
+
+<div id="lightbox" hidden><img alt=""><p></p></div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
